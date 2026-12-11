@@ -15,6 +15,7 @@ img{width:100%;border-radius:10px;margin-top:14px}
 form{display:flex;gap:8px;margin-top:18px}input{flex:1;padding:10px;font-size:16px;border:1px solid #ccc;border-radius:8px;text-transform:uppercase}
 button{padding:10px 16px;background:#9a7414;color:#fff;border:0;border-radius:8px;font-size:16px}
 .prod{display:block;text-decoration:none;color:#222;background:#fff;border:2px solid #c99a33;border-radius:14px;overflow:hidden;margin-top:22px;box-shadow:0 2px 10px #0001}.prod img{margin:0;border-radius:0;display:block}.pi{padding:14px;text-align:center;font-family:Arial,sans-serif}.pn{font-family:Georgia,serif;font-size:20px;color:#9a7414;font-weight:bold}.pc{color:#777;font-size:13px;margin-top:4px}.pp{font-size:20px;font-weight:bold;margin-top:6px}
+.wa{display:block;text-align:center;background:#25D366;color:#fff;font-family:Arial,sans-serif;font-weight:bold;font-size:17px;padding:13px;border-radius:10px;text-decoration:none}
 .foot{text-align:center;font-size:12px;color:#888;margin-top:22px;font-family:Arial,sans-serif}
 </style></head><body><div class="wrap">
 <h1>NOORAIN PERFUME</h1><div class="sub">AUTHENTICITY CHECK · SINCE 2026</div>
@@ -22,18 +23,20 @@ button{padding:10px 16px;background:#9a7414;color:#fff;border:0;border-radius:8p
 <form onsubmit="location.search='?code='+encodeURIComponent(this.c.value.trim().toUpperCase());return false">
 <input name="c" placeholder="কোড লিখুন, যেমন SB10-001"><button>যাচাই</button></form>
 <div id="gallery"></div>
-<div class="foot">Noorain Perfume · Chattogram, Bangladesh · Trade License TRAD/CHTG/013629/2026</div>
+<div class="foot">Noorain Perfume · Chattogram, Bangladesh · Trade License TRAD/CHTG/013629/2026<br>WhatsApp: <a href="https://wa.me/8801750016123" style="color:#1d7a35">+880 1750-016123</a></div>
 </div>
-<script src="data.js?v=1796969030"></script>
+<script src="data.js?v=1796969187"></script>
 <script>
+const WA='8801750016123';
+function waBtn(b){const t='আসসালামু আলাইকুম, আমি Noorain Perfume-এর '+b.name+' '+b.ml+' ML (কোড '+b.code+(b.price?', ৳'+b.price:'')+') কিনতে চাই।';return '<a class="wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(t)+'">WhatsApp-এ অর্ডার করুন</a>';}
 const q=new URLSearchParams(location.search).get('code');const o=document.getElementById('out');
 if(!q){o.innerHTML='<div style="text-align:center">বোতলের QR স্ক্যান করুন বা নিচে কোড লিখুন।</div>';}
 {const list=BOTTLES.filter(x=>x.photo);
 const g=document.getElementById('gallery');
-g.innerHTML='<h2 style="text-align:center;color:#9a7414;letter-spacing:2px;margin:30px 0 0;font-size:20px">আমাদের কালেকশন</h2>'+list.map(b=>'<a class="prod" href="?code='+b.code+'"><img src="'+b.photo+'" alt="'+b.name+'"><div class="pi"><div class="pn">'+b.name+' · '+b.ml+' ML</div><div class="pc">Code: '+b.code+'</div>'+(b.price?'<div class="pp">৳'+b.price+'</div>':'')+'</div></a>').join('');}
+g.innerHTML='<h2 style="text-align:center;color:#9a7414;letter-spacing:2px;margin:30px 0 0;font-size:20px">আমাদের কালেকশন</h2>'+list.map(b=>'<div class="prod"><a href="?code='+b.code+'" style="text-decoration:none;color:#222"><img src="'+b.photo+'" alt="'+b.name+'"><div class="pi"><div class="pn">'+b.name+' · '+b.ml+' ML</div><div class="pc">Code: '+b.code+'</div>'+(b.price?'<div class="pp">৳'+b.price+'</div>':'')+'</div></a><div style="padding:0 14px 16px">'+waBtn(b)+'</div></div>').join('');}
 if(q){const b=BOTTLES.find(x=>x.code===q.toUpperCase());
 if(b){o.innerHTML='<div class="ok">✔ আসল Noorain পণ্য</div><div style="text-align:center;font-size:13px;color:#555">Genuine Noorain Perfume</div><table>'+
 '<tr><td>কোড</td><td><b>'+b.code+'</b></td></tr><tr><td>নাম</td><td>'+b.name+'</td></tr><tr><td>ধরন</td><td>'+b.type+'</td></tr>'+
-'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+(b.made?'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr>':'')+'</table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
+'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+(b.made?'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr>':'')+'</table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'')+'<div style="margin-top:14px">'+waBtn(b)+'</div>';}
 else{o.innerHTML='<div class="bad">✘ এই কোড আমাদের রেকর্ডে নেই</div><div style="text-align:center;font-size:13px;margin-top:8px">কোড: '+q.replace(/[<>&"]/g,'')+' — পণ্যটি আসল নাও হতে পারে। আমাদের সাথে যোগাযোগ করুন।</div>';}}
 </script></body></html>
