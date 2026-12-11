@@ -27,11 +27,11 @@ button{padding:10px 16px;background:#9a7414;color:#fff;border:0;border-radius:8p
 <script src="data.js"></script>
 <script>
 const q=new URLSearchParams(location.search).get('code');const o=document.getElementById('out');
-if(!q){const list=BOTTLES.filter(x=>x.photo);
-o.innerHTML='<div style="text-align:center">বোতলের QR স্ক্যান করুন বা নিচে কোড লিখুন।</div>';
+if(!q){o.innerHTML='<div style="text-align:center">বোতলের QR স্ক্যান করুন বা নিচে কোড লিখুন।</div>';}
+{const list=BOTTLES.filter(x=>x.photo);
 const g=document.getElementById('gallery');
-g.innerHTML=list.map(b=>'<a class="prod" href="?code='+b.code+'"><img src="'+b.photo+'" alt="'+b.name+'"><div class="pi"><div class="pn">'+b.name+' · '+b.ml+' ML</div><div class="pc">Code: '+b.code+'</div>'+(b.price?'<div class="pp">৳'+b.price+'</div>':'')+'</div></a>').join('');}
-else{const b=BOTTLES.find(x=>x.code===q.toUpperCase());
+g.innerHTML='<h2 style="text-align:center;color:#9a7414;letter-spacing:2px;margin:30px 0 0;font-size:20px">আমাদের কালেকশন</h2>'+list.map(b=>'<a class="prod" href="?code='+b.code+'"><img src="'+b.photo+'" alt="'+b.name+'"><div class="pi"><div class="pn">'+b.name+' · '+b.ml+' ML</div><div class="pc">Code: '+b.code+'</div>'+(b.price?'<div class="pp">৳'+b.price+'</div>':'')+'</div></a>').join('');}
+if(q){const b=BOTTLES.find(x=>x.code===q.toUpperCase());
 if(b){o.innerHTML='<div class="ok">✔ আসল Noorain পণ্য</div><div style="text-align:center;font-size:13px;color:#555">Genuine Noorain Perfume</div><table>'+
 '<tr><td>কোড</td><td><b>'+b.code+'</b></td></tr><tr><td>নাম</td><td>'+b.name+'</td></tr><tr><td>ধরন</td><td>'+b.type+'</td></tr>'+
 '<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr></table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
