@@ -9,5 +9,5 @@ const BOTTLES = [
   {code:"SB6-001",  name:"Sweet Breeze", type:"Attar (alcohol-free)", ml:6,  made:"2026-12-09", price:535, photo:"img/SB6-001.jpg"},
   {code:"SB10-001", name:"Sweet Breeze", type:"Attar (alcohol-free)", ml:10, made:"2026-12-09", price:835, photo:"img/SB10-001.jpg"},
   {code:"IB30-001", name:"Ice Blue", type:"Perfume (Eau de Parfum)", ml:30, made:"", price:750, photo:"img/IB30-001.jpg"},
-  {code:"IB30-002", name:"Ice Blue", type:"Perfume (Eau de Parfum)", ml:30, made:"", photo:""},
+  {code:"IB30-002", name:"Ice Blue", type:"Perfume (Eau de Parfum)", ml:30, made:"", price:750, photo:"img/IB30-002.jpg"},
 ];
