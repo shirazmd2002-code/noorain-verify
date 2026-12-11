@@ -24,7 +24,7 @@ button{padding:10px 16px;background:#9a7414;color:#fff;border:0;border-radius:8p
 <div id="gallery"></div>
 <div class="foot">Noorain Perfume · Chattogram, Bangladesh · Trade License TRAD/CHTG/013629/2026</div>
 </div>
-<script src="data.js?v=1796967064"></script>
+<script src="data.js?v=1796968276"></script>
 <script>
 const q=new URLSearchParams(location.search).get('code');const o=document.getElementById('out');
 if(!q){o.innerHTML='<div style="text-align:center">বোতলের QR স্ক্যান করুন বা নিচে কোড লিখুন।</div>';}
@@ -34,6 +34,6 @@ g.innerHTML='<h2 style="text-align:center;color:#9a7414;letter-spacing:2px;margi
 if(q){const b=BOTTLES.find(x=>x.code===q.toUpperCase());
 if(b){o.innerHTML='<div class="ok">✔ আসল Noorain পণ্য</div><div style="text-align:center;font-size:13px;color:#555">Genuine Noorain Perfume</div><table>'+
 '<tr><td>কোড</td><td><b>'+b.code+'</b></td></tr><tr><td>নাম</td><td>'+b.name+'</td></tr><tr><td>ধরন</td><td>'+b.type+'</td></tr>'+
-'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr></table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
+'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+(b.made?'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr>':'')+'</table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
 else{o.innerHTML='<div class="bad">✘ এই কোড আমাদের রেকর্ডে নেই</div><div style="text-align:center;font-size:13px;margin-top:8px">কোড: '+q.replace(/[<>&"]/g,'')+' — পণ্যটি আসল নাও হতে পারে। আমাদের সাথে যোগাযোগ করুন।</div>';}}
 </script></body></html>
