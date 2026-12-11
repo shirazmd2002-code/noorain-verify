@@ -29,6 +29,6 @@ if(!q){o.innerHTML='<div style="text-align:center">বোতলের QR স্�
 else{const b=BOTTLES.find(x=>x.code===q.toUpperCase());
 if(b){o.innerHTML='<div class="ok">✔ আসল Noorain পণ্য</div><div style="text-align:center;font-size:13px;color:#555">Genuine Noorain Perfume</div><table>'+
 '<tr><td>কোড</td><td><b>'+b.code+'</b></td></tr><tr><td>নাম</td><td>'+b.name+'</td></tr><tr><td>ধরন</td><td>'+b.type+'</td></tr>'+
-'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr><tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr></table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
+'<tr><td>পরিমাণ</td><td>'+b.ml+' ML</td></tr>'+(b.price?'<tr><td>মূল্য</td><td><b>৳'+b.price+'</b></td></tr>':'')+'<tr><td>তৈরির তারিখ</td><td>'+b.made+'</td></tr></table>'+(b.photo?'<img src="'+b.photo+'" alt="">':'');}
 else{o.innerHTML='<div class="bad">✘ এই কোড আমাদের রেকর্ডে নেই</div><div style="text-align:center;font-size:13px;margin-top:8px">কোড: '+q.replace(/[<>&"]/g,'')+' — পণ্যটি আসল নাও হতে পারে। আমাদের সাথে যোগাযোগ করুন।</div>';}}
 </script></body></html>
