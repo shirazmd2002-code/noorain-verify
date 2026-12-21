@@ -12,4 +12,7 @@ const BOTTLES = [
   {code:"IB30-002", name:"Ice Blue", type:"Perfume (Eau de Parfum)", ml:30, made:"", price:750, photo:"img/IB30-002.jpg"},
   {code:"AV50-001", name:"Aventus", type:"Perfume (Eau de Parfum)", ml:50, made:"2026-12-21", photo:""},
   {code:"CB50-001", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:50, made:"2026-12-21", photo:""},
+  {code:"CB30-001", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:30, made:"2026-12-21", photo:""},
+  {code:"CB15-001", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:15, made:"2026-12-21", photo:""},
+  {code:"CB15-002", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:15, made:"2026-12-21", photo:""},
 ];
