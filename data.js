@@ -18,4 +18,7 @@ const BOTTLES = [
   {code:"AF30-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:30, made:"2026-12-23", photo:""},
   {code:"AF25-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:25, made:"2026-12-23", photo:""},
   {code:"AF8-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:8, made:"2026-12-23", photo:""},
+  {code:"IS30-001", name:"Ice Signature", type:"Perfume (Eau de Parfum)", ml:30, made:"2026-12-23", photo:""},
+  {code:"IS25-001", name:"Ice Signature", type:"Perfume (Eau de Parfum)", ml:25, made:"2026-12-23", photo:""},
+  {code:"IS8-001", name:"Ice Signature", type:"Perfume (Eau de Parfum)", ml:8, made:"2026-12-23", photo:""},
 ];
