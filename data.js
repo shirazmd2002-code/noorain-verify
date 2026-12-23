@@ -15,4 +15,7 @@ const BOTTLES = [
   {code:"CB30-001", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:30, made:"2026-12-21", photo:""},
   {code:"CB15-001", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:15, made:"2026-12-21", photo:""},
   {code:"CB15-002", name:"Blossom Al Arais", type:"Perfume (Eau de Parfum)", ml:15, made:"2026-12-21", photo:""},
+  {code:"AF30-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:30, made:"2026-12-23", photo:""},
+  {code:"AF25-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:25, made:"2026-12-23", photo:""},
+  {code:"AF8-001", name:"Arabian Flame", type:"Perfume (Eau de Parfum)", ml:8, made:"2026-12-23", photo:""},
 ];
