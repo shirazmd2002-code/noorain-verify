@@ -36,7 +36,7 @@ function render(){
   }).join('')+'</div>';
 }
 // Swapno Dhara page only: give Noorain Perfume its own tab, and size the bottom home link.
-(function swapnoTab(){
+function swapnoTab(){
   var nav=document.querySelector('nav.shop-collection-tabs');
   if(!nav||nav.querySelector('[href="#noorain"]'))return;
   var fix=document.createElement('style');
@@ -62,7 +62,9 @@ function render(){
   window.addEventListener('hashchange',show);
   window.addEventListener('popstate',show);
   show();
-})();
+}
+// The tab bar is built by the page's deferred scripts, so wait for them.
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',swapnoTab);else swapnoTab();
 var s=document.createElement('script');
 s.src=BASE+'data.js?t='+Date.now();
 s.onload=render;
