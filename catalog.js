@@ -24,6 +24,7 @@ function render(){
     if(b.photo&&!p.photo)p.photo=b.photo;
     if(!p.sizes[b.ml])p.sizes[b.ml]=b.price||0;
   });
+  names.sort(function(a,b){return (map[b].photo?1:0)-(map[a].photo?1:0);}); // cards with photos first
   box.innerHTML='<h2>NOORAIN PERFUME কালেকশন</h2><div class="nr-grid">'+names.map(function(n){
     var p=map[n];
     var sizes=Object.keys(p.sizes).map(Number).sort(function(a,b){return a-b;}).map(function(ml){
@@ -34,6 +35,34 @@ function render(){
       '<a class="nr-wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">WhatsApp-এ অর্ডার করুন</a></div></div>';
   }).join('')+'</div>';
 }
+// Swapno Dhara page only: give Noorain Perfume its own tab, and size the bottom home link.
+(function swapnoTab(){
+  var nav=document.querySelector('nav.shop-collection-tabs');
+  if(!nav||nav.querySelector('[href="#noorain"]'))return;
+  var fix=document.createElement('style');
+  fix.textContent='.site-home-float{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;text-decoration:none;color:#17343b}'+
+    '.site-home-float svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2}';
+  document.head.appendChild(fix);
+  var main=nav.parentNode, own=nav.querySelector('a');
+  var tab=document.createElement('a');tab.href='#noorain';tab.textContent='Noorain Perfume';
+  nav.insertBefore(tab,own.nextSibling);
+  main.insertBefore(box,nav.nextSibling);
+  function show(){
+    var on=location.hash==='#noorain';
+    for(var el=box.nextElementSibling;el;el=el.nextElementSibling){
+      if(!el.classList.contains('shop-contact-quick'))el.style.display=on?'none':'';
+    }
+    box.style.display=on?'':'none';
+    tab.classList.toggle('active',on);
+    own.classList.toggle('active',!on);
+  }
+  own.addEventListener('click',function(e){
+    e.preventDefault();history.pushState(null,'',location.pathname+location.search);show();
+  });
+  window.addEventListener('hashchange',show);
+  window.addEventListener('popstate',show);
+  show();
+})();
 var s=document.createElement('script');
 s.src=BASE+'data.js?t='+Date.now();
 s.onload=render;
